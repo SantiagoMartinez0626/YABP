@@ -1,0 +1,112 @@
+- React Native con Expo para el frontend móvil
+- Node.js/Express para el backend
+
+
+
+Carpetas principales
+- assets/: Imágenes, fuentes y otros recursos estáticos.
+- components/: Componentes reutilizables de la UI (botones, inputs, etc.).
+- app/: Suele contener la navegación y las pantallas principales de la app.
+- hooks/: Custom hooks de React para lógica reutilizable.
+- constants/: Variables y configuraciones constantes (colores, rutas, etc.).
+- scripts/: Scripts utilitarios para automatizar tareas.
+
+- Navegación y pantallas: En la carpeta app/ normalmente están las pantallas (screens) y la configuración de la navegación (por ejemplo, usando React Navigation).
+- Componentes reutilizables: En components/ se colocan los componentes que se usan en varias partes de la app.
+- Lógica reutilizable: En hooks/ se ponen hooks personalizados para lógica que se repite.
+- Recursos estáticos: En assets/ van imágenes, fuentes, etc.
+- Constantes y configuración: En constants/ se centralizan valores que no cambian (colores, rutas, etc.).
+
+
+
+✅ FUNCIONES MÁS VALORADAS EN APPS DE CICLO MENSTRUAL
+1. Calendario del ciclo
+- Muestra visualmente los días de menstruación, ovulación y días fértiles.
+- Predice próximos ciclos según historial del usuario.
+- Permite ver meses anteriores y siguientes.
+
+2. Registro de síntomas diarios
+Los usuarios pueden registrar:
+- Dolor (cabeza, abdominal, espalda)
+- Estado de ánimo (ansiedad, tristeza, euforia, etc.)
+- Flujo menstrual (ligero, medio, abundante)
+- Secreción vaginal (tipo y cantidad)
+- Relaciones sexuales
+- Cambios físicos (acné, hinchazón, apetito)
+Se usa para personalizar predicciones.
+
+3. Predicción inteligente
+Usa machine learning o lógica estadística para:
+- Predecir próximos ciclos.
+- Calcular ventana fértil (basado en la duración del ciclo y síntomas).
+- Identificar irregularidades o patrones únicos.
+
+4. Modo embarazo / planificación
+Cambia el enfoque de la app si la persona busca quedar embarazada.
+- Muestra probabilidades de fertilidad diaria.
+- Da consejos de salud o nutrición reproductiva.
+
+5. Análisis estadístico personalizado
+Gráficas o informes sobre:
+- Duración promedio del ciclo.
+- Síntomas frecuentes.
+
+
+
+⚙️ ¿CÓMO FUNCIONAN LAS APPS CON ESTADÍSTICAS?
+a) Recolección de datos
+El usuario introduce manualmente datos (fecha de inicio de menstruación, síntomas diarios).
+
+b) Procesamiento y aprendizaje
+Se analizan los datos mediante reglas básicas.
+Con machine learning, se analiza el patrón personal del ciclo y se ajustan predicciones.
+
+c) Visualización
+El sistema genera un calendario predictivo.
+Gráficas y estadísticas mensuales, comparativas, promedios.
+
+
+
+🛠️ SUGERENCIAS PARA TU PROYECTO
+Módulos esenciales para empezar:
+Registro del usuario y perfil (edad, tipo de ciclo)
+Calendario visual interactivo
+Algoritmo básico para predecir menstruación y ovulación
+Generación de reportes simples
+
+
+
+📋 REGLAS BÁSICAS EN APPS DE CICLO MENSTRUAL
+
+1. Promedio de duración del ciclo
+📌 Regla: Se calcula el promedio de duración entre el primer día de un periodo y el siguiente.
+
+Ejemplo:
+Si el usuario ha registrado:
+Ciclo 1: 28 días
+Ciclo 2: 30 días
+Ciclo 3: 29 días
+Promedio = (28 + 30 + 29) / 3 = 29 días
+🔄 Este promedio se usa para predecir el inicio del próximo periodo.
+
+2. Promedio de duración del sangrado
+📌 Regla: Se calcula cuántos días dura en promedio la menstruación.
+
+Ejemplo:
+Menstruación: 5 días promedio
+Se predice que la próxima durará también 5 días, a menos que el usuario indique lo contrario.
+
+3. Fase lútea estándar (segunda mitad del ciclo)
+📌 Regla biológica: Se asume que la fase lútea dura aproximadamente 14 días después de la ovulación.
+
+Entonces:
+Día de ovulación = duración del ciclo - 14
+Ejemplo: Si el ciclo dura 29 días → Ovulación estimada el día 15.
+
+4. Ventana fértil
+📌 Regla: La fertilidad se considera alta desde 5 días antes hasta 1 día después de la ovulación.
+
+Esto se basa en que:
+Los espermatozoides pueden vivir hasta 5 días.
+El óvulo vive entre 12 y 24 horas.
+🔍 Esto permite marcar en el calendario una ventana fértil de 6 días, centrada en la ovulación estimada.
